@@ -31,7 +31,7 @@
     { "prefix": "ipad 11", "label": "ipad11car-Esubject", "kind": "student" },
      { "prefix": "ipad 12", "label": "ipad12car-global", "kind": "student" },
      { "prefix": "ipad 9", "label": "ipad9car-圖書室", "kind": "student" },
-    { "prefix": "ipad 8", "label": "ipad8car-now林嘉威-oldlib", "kind": "student" }
+    { "prefix": "ipad 8", "label": "ipad8car", "kind": "student" }
   ],
   "otherLabel": "其他"
 }
