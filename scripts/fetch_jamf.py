@@ -144,9 +144,10 @@ def classify(username: str, name: str):
     for key in (username, name):
         key = (key or "").upper()
         for prefix, label, kind in CARTS:
-            m = re.search(rf"(^|[-_]){re.escape(prefix)}[-_\s](\d+)", key)
+            m = re.search(rf"(^|[-_]){re.escape(prefix)}[-_\s](\d*)", key)
             if m:
-                return prefix, label, kind, int(m.group(1))
+                slot = int(m.group(1)) if m.group(1) else None
+                return prefix, label, kind, slot
     return "OTHER", OTHER, "other", None
 
 
